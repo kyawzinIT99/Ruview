@@ -1,0 +1,38 @@
+{
+  "server": {
+    "host": "localhost",
+    "port": 3000,
+    "poll_interval_seconds": 5,
+    "failure_threshold": 3
+  },
+  "thresholds": {
+    "breathing_rate_min_bpm": 6,
+    "breathing_rate_max_bpm": 30,
+    "heart_rate_min_bpm": 40,
+    "heart_rate_max_bpm": 130,
+    "no_movement_seconds": 120,
+    "signal_quality_min": 0.2,
+    "confidence_min": 0.4
+  },
+  "alerts": {
+    "desktop_notification": true,
+    "email": {
+      "enabled": false,
+      "smtp_host": "smtp.gmail.com",
+      "smtp_port": 587,
+      "sender": "your@gmail.com",
+      "password": "your-app-password",
+      "recipients": [
+        "family@example.com"
+      ]
+    },
+    "webhook": {
+      "enabled": false,
+      "url": "",
+      "method": "POST",
+      "headers": {
+        "Content-Type": "application/json"
+      }
+    }
+  }
+}

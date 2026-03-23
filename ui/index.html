@@ -509,5 +509,11 @@
 
     <!-- Load application scripts as modules -->
     <script type="module" src="app.js"></script>
+
+    <!-- Alert System: on-screen + sound + browser notifications -->
+    <script type="module">
+      import { alertSystem } from './components/AlertSystem.js';
+      alertSystem.init();
+    </script>
 </body>
 </html>
